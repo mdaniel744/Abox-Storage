@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.local/
+.env*
+*.log
+*.tsbuildinfo
+*.sql
+*.sql.gz
+*.wpress
+*.zip
+*.tar.gz
+__pycache__/
